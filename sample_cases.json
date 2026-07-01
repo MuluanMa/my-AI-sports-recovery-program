@@ -1,0 +1,26 @@
+[
+  {
+    "id": "case-001",
+    "athlete": "Recreational runner",
+    "sport": "running",
+    "symptoms": ["knee pain", "lateral pain", "pain on stairs"],
+    "training_load": "high",
+    "input": "Sharp pain on the outside of my right knee after a 10k. Started at mile 4. Pain is 6/10 when going downstairs."
+  },
+  {
+    "id": "case-002",
+    "athlete": "Weekend basketball player",
+    "sport": "basketball",
+    "symptoms": ["ankle pain", "swelling", "limping"],
+    "training_load": "moderate",
+    "input": "Twisted my left ankle landing on another player's foot. Swollen within an hour. Can walk but limping."
+  },
+  {
+    "id": "case-003",
+    "athlete": "CrossFit athlete",
+    "sport": "crossfit",
+    "symptoms": ["shoulder soreness", "overhead discomfort"],
+    "training_load": "high",
+    "input": "Dull ache in both shoulders after overhead pressing. Worse the day after training. No sharp pain or numbness."
+  }
+]
